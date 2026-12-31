@@ -2,9 +2,9 @@
 """
 vb6_to_vbn.py — конвертер исходников Visual Basic 6.0 (StealthBot) в VB.NET (.NET 10).
 
-  * .bas  -> Modules/Module <Name>.Partial.vb   (имя из Attribute VB_Name)
-  * .cls  -> Classes/Class <Name>.Partial.vb    (Class_Initialize -> New, Class_Terminate -> Finalize)
-  * .frm  -> Forms/Form <Name>.Partial.vb       (только код формы; дизайн-секция и OCX-контролы не переносятся)
+  * .bas  -> Modules/<Name>.vb   (имя из Attribute VB_Name)
+  * .cls  -> Classes/<Name>.vb    (Class_Initialize -> New, Class_Terminate -> Finalize)
+  * .frm  -> Forms/<Name>.vb       (только код формы; дизайн-секция и OCX-контролы не переносятся)
   * Declare Function/Sub с Lib/Alias -> DllImport-обёртки
   * Long -> Integer, Integer -> Short, Variant -> Object, Any -> Object
   * vbNullString -> Global.VbNullString, MsgBox -> MessageBox.Show и т.д.
@@ -213,7 +213,7 @@ def write_out(dest, wrapper_open, code, wrapper_close):
 def convert_bas(path):
     name = get_vb_name(path)
     code = convert_code(strip_common_header(read(path)))
-    dest = os.path.join(DST, 'Modules', f'Module {name}.Partial.vb')
+    dest = os.path.join(DST, 'Modules', f'{name}.vb')
     write_out(dest, f'Partial Module {name}', code, 'End Module')
     return dest
 
@@ -222,7 +222,7 @@ def convert_cls(path):
     code = convert_code(strip_class_header(strip_common_header(read(path))))
     code = CLASS_INIT.sub(r'\1 Sub New(', code)
     code = CLASS_TERM.sub(r'Protected Overrides Sub Finalize(', code)
-    dest = os.path.join(DST, 'Classes', f'Class {name}.Partial.vb')
+    dest = os.path.join(DST, 'Classes', f'{name}.vb')
     write_out(dest, f'Partial Class {name}', code, 'End Class')
     return dest
 
@@ -239,7 +239,7 @@ def convert_frm(path):
     name, code = extract_frm_code(path)
     code = convert_code(code)
     code = re.sub(r'^(.*Handles\s+.+)$', r"' TODO(missing-controls): \1", code, flags=re.M)
-    dest = os.path.join(DST, 'Forms', f'Form {name}.Partial.vb')
+    dest = os.path.join(DST, 'Forms', f'{name}.vb')
     header = (f'Partial Public Class {name}\n'
               f'    Inherits Form\n'
               f"    '\\ TODO: дизайн VB6-формы и OCX-контролы не перенесены; создайте их в InitializeComponent")
