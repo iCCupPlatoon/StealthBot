@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Class clsCommandObjStatic
-Option Explicit
+    Option Explicit On
 
 '// This function returns a clsCommandObj that is populated with instance of the command
 '// object.

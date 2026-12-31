@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Public Class frmSplash
     Inherits Form
     '\ TODO: дизайн VB6-формы и OCX-контролы не перенесены; создайте их в InitializeComponent
-Option Explicit
+    Option Explicit On
 
 Private lStartTick As Decimal  ' The tick count when the form was loaded.
 Private bHasShown As Boolean    ' Set to true after 1 second

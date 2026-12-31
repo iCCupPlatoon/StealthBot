@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Class clsDataStorage
-Option Explicit
+    Option Explicit On
 Private m_lNLSHandle As Integer
 
 Private m_ServerToken         As Integer

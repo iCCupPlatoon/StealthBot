@@ -6,37 +6,37 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modEnum
-Option Explicit
+    Option Explicit On
 
 'modEnum - project StealthBot
 'February 2004 - Stealth [stealth at stealthbot dot net]
 
 
 'UDTS
-Public Type udtChanList
+Public Structure udtChanList
     Current         As String
     Flags           As Integer
     Designated      As String
     staticDesignee  As String
-End Type
+End Structure
 
-Public Type udtOutFilters
+Public Structure udtOutFilters
     ofFind      As String
     ofReplace   As String
-End Type
+End Structure
 
-Public Type udtBanList
+Public Structure udtBanList
     Username        As String
     UsernameActual  As String
     cOperator       As String
-End Type
+End Structure
 
-Public Type udtAutoRespond
+Public Structure udtAutoRespond
     Check As String
     Reply As String
-End Type
+End Structure
 
-Public Type udtProductInfo
+Public Structure udtProductInfo
     Code As String
     ShortCode As String
     KeyCount As Short
@@ -45,34 +45,34 @@ Public Type udtProductInfo
     BNLS_ID As Integer
     LogonSystem As Integer
     VersionByte As Integer
-End Type
+End Structure
 
-Public Type udtCustomCommandData
+Public Structure udtCustomCommandData
     reqAccess   As Short
     Query       As String * 20
     Action      As String * 500
-End Type
+End Structure
 
-Public Type udtUserAccess
+Public Structure udtUserAccess
     Username        As String
     Rank            As Short
     Flags           As String
     Groups          As Collection
     BanMessage      As String
-End Type
+End Structure
 
 'Public Type udtQueue
 '    Message     As String
 '    Priority    As Byte
 'End Type
 
-Public Type udtMail
+Public Structure udtMail
     To      As String * 30
     From    As String * 30
     Message As String * 225
-End Type
+End Structure
 
-Public Type udtProxyConnectionInfo
+Public Structure udtProxyConnectionInfo
     ' config
     ServerType As enuServerTypes
     UseProxy As Boolean
@@ -89,9 +89,9 @@ Public Type udtProxyConnectionInfo
     RemoteHostIP As String
     RemotePort As Integer
     RemoteResolveHost As Boolean
-End Type
+End Structure
 
-Public Type udtServerRequest
+Public Structure udtServerRequest
     ResponseReceived As Boolean
     HandlerType As enuServerRequestHandlerType
     Command As clsCommandObj
@@ -99,7 +99,7 @@ Public Type udtServerRequest
     PacketCommand As Byte
     Cookie As Integer
     Tag As Object
-End Type
+End Structure
 
 Public Enum enuClanResponseValue
     clresSuccess = 0
@@ -125,25 +125,25 @@ Public Enum enuClanRank
     clrankChieftain = 4
 End Enum
    
-Public Type FLASHWINFO
+Public Structure FLASHWINFO
     cbSize      As Integer
     hWnd        As Integer
     dwFlags     As Integer
     uCount      As Integer
     dwTimeout   As Integer
-End Type
+End Structure
 
-Public Type POINTAPI
+Public Structure POINTAPI
     x As Integer
     y As Integer
-End Type
+End Structure
 
-Public Type LVHITTESTINFO
+Public Structure LVHITTESTINFO
     pt As POINTAPI
     Flags As Integer
     iItem As Integer
     iSubItem As Integer
-End Type
+End Structure
 
 Public Enum inetQueueModes
     inqReset = 0

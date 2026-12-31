@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modStaticClasses
-Option Explicit
+    Option Explicit On
 
 '// declare a single static class instance
 Dim static_clsCommandObj As clsCommandObjStatic

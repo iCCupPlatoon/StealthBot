@@ -7,7 +7,7 @@ Namespace StealthBot
 
 Partial Module modMail
 'modMail - project StealthBot - authored 8/3/04 andy@stealthbot.net
-Option Explicit
+    Option Explicit On
 
 Private CurrentOpenFile As Short
 Private CurrentRecord   As Integer

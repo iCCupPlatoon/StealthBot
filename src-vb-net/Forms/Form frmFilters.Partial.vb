@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Public Class frmFilters
     Inherits Form
     '\ TODO: дизайн VB6-формы и OCX-контролы не перенесены; создайте их в InitializeComponent
-Option Explicit
+    Option Explicit On
 Private OldMaxBlockIndex    As Short
 Private OldMaxFilterIndex   As Short
 ' Updated later to erase old entries

@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Class clsClanPacketHandler
-Option Explicit
+    Option Explicit On
 
 'clsClanPacketHandler - project StealthBot - authored by Stealth (stealth@stealthbot.net)
 

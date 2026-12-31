@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Class clsQueueObj
-Option Explicit
+    Option Explicit On
 
 Private m_ObjID    As Double
 Private m_Message  As String

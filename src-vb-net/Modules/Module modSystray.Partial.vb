@@ -6,11 +6,11 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modSystray
-Option Explicit
+    Option Explicit On
 
 Public Declare Function Shell_NotifyIconA(ByVal dwMessage As Short, ByRef lpData As NOTIFYICONDATA) As Short  '\ VB6: Declare Function "Shell_NotifyIcon" Lib "shell32.dll"
 
-Public Type NOTIFYICONDATA
+Public Structure NOTIFYICONDATA
     cbSize           As Integer
     hWnd             As Integer
     uId              As Integer
@@ -18,9 +18,9 @@ Public Type NOTIFYICONDATA
     uCallBackMessage As Integer
     hIcon            As Integer
     szTip            As String * 64
-End Type
+End Structure
     
-Public Type MENUITEMINFO
+Public Structure MENUITEMINFO
     cbSize        As Integer
     fMask         As Integer
     fType         As Integer
@@ -32,7 +32,7 @@ Public Type MENUITEMINFO
     dwItemData    As Integer
     dwTypeData    As String
     cch           As Integer
-End Type
+End Structure
 
 'constants required by Shell_NotifyIcon API call:
 Public Const NIM_ADD = &H0

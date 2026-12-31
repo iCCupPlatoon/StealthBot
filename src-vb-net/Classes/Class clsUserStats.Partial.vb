@@ -9,7 +9,7 @@ Partial Class clsUserStats
 ' clsUserStats.cls
 ' Copyright (C) 2008 Eric Evans
 
-Option Explicit
+    Option Explicit On
 
 ' variables
 Private m_stat_string         As String

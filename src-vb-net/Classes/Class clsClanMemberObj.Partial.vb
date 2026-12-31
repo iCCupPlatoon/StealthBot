@@ -9,7 +9,7 @@ Partial Class clsClanMemberObj
 ' clsClanMemberObj.cls
 ' Copyright (C) 2008 Eric Evans
 
-Option Explicit
+    Option Explicit On
 
 Private m_Name        As String
 Private m_DisplayName As String

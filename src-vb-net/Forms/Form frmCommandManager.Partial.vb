@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Public Class frmCommandManager
     Inherits Form
     '\ TODO: дизайн VB6-формы и OCX-контролы не перенесены; создайте их в InitializeComponent
-Option Explicit
+    Option Explicit On
 
 '// Enums
 Private Enum NodeType
@@ -17,20 +17,20 @@ Private Enum NodeType
     nRestriction = 2
 End Enum
 
-Private Type CommandGroup
+Private Structure CommandGroup
     ScriptName As String
     CommandCount As Short
-End Type
+End Structure
 
 '// Stores information about the selected node in the treeview
-Private Type SelectedElement
+Private Structure SelectedElement
     TheNodeType As NodeType
     IsDirty As Boolean
     CommandName As String
     ParameterName As String
     RestrictionName As String
     CommandGroup As CommandGroup
-End Type
+End Structure
 
 Private m_Commands As clsCommandDocObj
 Private m_CommandGroups() As CommandGroup

@@ -10,7 +10,7 @@ Partial Class clsCommandDocObj
 ' Copyright (C) 2007 Eric Evans
 
 
-Option Explicit
+    Option Explicit On
 
 
 Private m_Database       As DOMDocument60

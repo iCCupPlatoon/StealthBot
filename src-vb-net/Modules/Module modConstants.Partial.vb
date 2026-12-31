@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modConstants
-Option Explicit
+    Option Explicit On
 
 Public Const REVISION As String = ""
 Public Const VERCODE As String = "2697"

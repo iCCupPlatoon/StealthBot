@@ -9,7 +9,7 @@ Partial Module modDateTime
 ' modDateTime.bas
 ' Copyright (C) 2008 Eric Evans
 
-Option Explicit
+    Option Explicit On
 
 Public Declare Function GetSystemTime() As SYSTEMTIME  '\ VB6: Declare Function "GetSystemTime" Lib "Kernel32.dll"
 Public Declare Function FileTimeToSystemTime(lpFileTime As FILETIME, lpSystemTime As SYSTEMTIME) As Short  '\ VB6: Declare Function "FileTimeToSystemTime" Lib "Kernel32.dll"
@@ -24,12 +24,12 @@ Private Const TIME_ZONE_ID_UNKNOWN = 0
 Private Const TIME_ZONE_ID_STANDARD = 1
 Private Const TIME_ZONE_ID_DAYLIGHT = 2
 
-Public Type FILETIME
+Public Structure FILETIME
     dwLowDateTime   As Integer
     dwHighDateTime  As Integer
-End Type
+End Structure
 
-Public Type SYSTEMTIME
+Public Structure SYSTEMTIME
     wYear             As Short
     wMonth            As Short
     wDayOfWeek        As Short
@@ -38,9 +38,9 @@ Public Type SYSTEMTIME
     wMinute           As Short
     wSecond           As Short
     wMilliseconds     As Short
-End Type
+End Structure
 
-Private Type TIME_ZONE_INFORMATION
+Private Structure TIME_ZONE_INFORMATION
     Bias                   As Integer
     StandardName(0 To 31)  As Short
     StandardDate           As SYSTEMTIME
@@ -48,7 +48,7 @@ Private Type TIME_ZONE_INFORMATION
     DaylightName(0 To 31)  As Short
     DaylightDate           As SYSTEMTIME
     DaylightBias           As Integer
-End Type
+End Structure
 
 Public Function UtcNow() As Date
     UtcNow = SystemTimeToDate(GetSystemTime())

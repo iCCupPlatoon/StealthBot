@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Module modUnsignedConversions
 ' From MSDN Knowledge Base: http://support.microsoft.com/kb/q189323/
 
-Option Explicit
+    Option Explicit On
 
 Private Const OFFSET_4 = 4294967296#
 Private Const MAXINT_4 = 2147483647

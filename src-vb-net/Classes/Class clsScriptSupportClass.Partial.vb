@@ -150,7 +150,7 @@ Partial Class clsScriptSupportClass
 ' *     - Added the OriginalStatstring variable to Event_Join(). It contains the unparsed statstring of the joining user
 ' */
 
-Option Explicit
+    Option Explicit On
 
 Public MyChannel As String  '// will contain the bot's current channel at runtime.
 Public BotFlags As Integer     '// will contain the bot's current battle.net flags at runtime.

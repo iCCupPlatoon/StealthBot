@@ -9,7 +9,7 @@ Partial Class clsQueue
 ' clsQueue.cls
 ' Copyright (C) 2008 Eric Evans
 
-Option Explicit
+    Option Explicit On
 
 Private Const MAX_PRIORITY_LEVEL = 100
 

@@ -32,7 +32,7 @@ Partial Class clsBNCSQueue
 '        p.put("credit rate", "This is the amount of time (in milliseconds) it takes to earn one credit.");
 
 ' PRIVATE VARIABLES
-Option Explicit
+    Option Explicit On
 
 Private LastSent As Decimal
 Private Credits As Integer

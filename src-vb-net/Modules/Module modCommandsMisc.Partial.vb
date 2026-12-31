@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modCommandsMisc
-Option Explicit
+    Option Explicit On
 'This modules holds all other command code that i couldnt think of which catergory it fell info :P
 
 Public Sub OnAddQuote(Command As clsCommandObj)

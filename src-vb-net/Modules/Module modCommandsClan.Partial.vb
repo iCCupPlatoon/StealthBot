@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modCommandsClan
-Option Explicit
+    Option Explicit On
 'This modules contains all the commands that have to do with Warcraft III's Clan system
 
 Public Sub OnClan(Command As clsCommandObj)

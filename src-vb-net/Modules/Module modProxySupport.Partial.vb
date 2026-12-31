@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modProxySupport
-Option Explicit
+    Option Explicit On
 
 'modProxySupport - project StealthBot
 'February 2004 - by Stealth [stealth at stealthbot dot net]

@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Public Class frmRealm
     Inherits Form
     '\ TODO: дизайн VB6-формы и OCX-контролы не перенесены; создайте их в InitializeComponent
-Option Explicit
+    Option Explicit On
 
 Private m_Unload_SuccessfulLogin As Boolean
 ' ticks until auto choose

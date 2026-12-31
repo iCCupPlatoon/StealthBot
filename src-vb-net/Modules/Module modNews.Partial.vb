@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modNews
-Option Explicit
+    Option Explicit On
 
 Public Function GetNewsURL() As String
     ' Changed link back to original one until everything gets moved. (8/20/09) -Pyro

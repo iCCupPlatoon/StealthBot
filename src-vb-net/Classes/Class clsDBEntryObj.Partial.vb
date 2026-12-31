@@ -9,7 +9,7 @@ Partial Class clsDBEntryObj
 ' clsDBEntryObj.cls
 ' Copyright (C) 2008 Eric Evans
 
-Option Explicit
+    Option Explicit On
 
 Private m_Type       As String
 Private m_Name       As String

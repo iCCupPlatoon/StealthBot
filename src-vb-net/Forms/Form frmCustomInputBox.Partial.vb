@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Public Class frmCustomInputBox
     Inherits Form
     '\ TODO: дизайн VB6-формы и OCX-контролы не перенесены; создайте их в InitializeComponent
-Option Explicit
+    Option Explicit On
 
 Private CurrentPos As Short
 Private InputMessages(0 To 9) As String

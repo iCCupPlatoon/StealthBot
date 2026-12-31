@@ -6,22 +6,22 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modSHA1
-Option Explicit
+    Option Explicit On
 
 'This code is really messy. It was taken from http://vb.wikia.com/wiki/SHA-1.bas by Andy (RealityRipple), and  
     then he added a few functions to it. After cleaning up the other warden code I got over it and I'm just  
     going to leave this the way it is. I fixed up the tabbing a bit. - FrOzeN
 
-Private Type FourBytes
+Private Structure FourBytes
     a As Byte
     b As Byte
     c As Byte
     d As Byte
-End Type
+End Structure
 
-Private Type OneLong
+Private Structure OneLong
     L As Integer
-End Type
+End Structure
 
 Public Function HashPassword(ByVal Password As String, Optional ByVal Version As enuSHA1Type = shaBrokenROL) As String
     Dim Data()   As Byte

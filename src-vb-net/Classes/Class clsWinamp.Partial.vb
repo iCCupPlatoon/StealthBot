@@ -7,7 +7,7 @@ Namespace StealthBot
 
 Partial Class clsWinamp
 
-Option Explicit
+    Option Explicit On
 
 ' Windows API Functions
 Private Declare Function OpenProcess(ByVal dwDesiredAccess As Short, ByVal blnheritHandle As Short, ByVal dwAppProcessId As Short) As Short  '\ VB6: Declare Function "OpenProcess" Lib "kernel32"
@@ -102,23 +102,23 @@ Private Const WA_PAUSE       As Integer = 40046
 Private Const WA_STOP        As Integer = 40047
 Private Const WA_FADEOUTSTOP As Integer = 40147
 
-Private Type extendedFileInfoStruct
+Private Structure extendedFileInfoStruct
     FileName As String
     metadata As String
     retlen   As Short
     ret      As String
-End Type
+End Structure
 
-Private Type COPYDATASTRUCT
+Private Structure COPYDATASTRUCT
     dwData As Integer
     cbData As Integer
     lpData As String
-End Type
+End Structure
 
-Private Type FILEINFO
+Private Structure FILEINFO
     File  As String
     Index As Integer
-End Type
+End Structure
 
 Private m_hWnd As Integer
 

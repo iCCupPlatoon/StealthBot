@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Public Class frmDBNameEntry
     Inherits Form
     '\ TODO: дизайн VB6-формы и OCX-контролы не перенесены; создайте их в InitializeComponent
-Option Explicit
+    Option Explicit On
 
 Private Sub cmdCancel_Click()
     frmDBManager.m_EntryName = Global.VbNullString

@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modCommandsOps
-Option Explicit
+    Option Explicit On
 'This module will hold all commands that have to deal with holding operator over a channel
 
 Private Const ERROR_NOT_OPS As String = "Error: This command requires channel operator status."

@@ -9,7 +9,7 @@ Partial Class clsClanObj
 ' clsMyClanObj.cls
 ' Copyright (C) 2008 Eric Evans
 
-Option Explicit
+    Option Explicit On
 
 Private m_PI       As Boolean
 Private m_PICookie As Integer

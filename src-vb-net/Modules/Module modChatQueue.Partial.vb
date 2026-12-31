@@ -7,7 +7,7 @@ Namespace StealthBot
 
 Partial Module modChatQueue
 
-Option Explicit
+    Option Explicit On
 
 Public Sub ChatQueue_Initialize()
     If (BotVars.ChatDelay > 0) Then

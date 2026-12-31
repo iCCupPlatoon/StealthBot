@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modCommandsChat
-Option Explicit
+    Option Explicit On
 'This module will contain all the command code for commands that affect the chat environment
 'Things like Say, DND, Squelch, etc...
 Private m_AwayMessage As String

@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Public Class frmSettings
     Inherits Form
     '\ TODO: дизайн VB6-формы и OCX-контролы не перенесены; создайте их в InitializeComponent
-Option Explicit
+    Option Explicit On
 
 Private mColors()           As Integer
 Private FirstRun            As Byte

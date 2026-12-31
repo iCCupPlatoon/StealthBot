@@ -9,7 +9,7 @@ Partial Module modQueueObj
 ' modQueueObj.mod
 ' Copyright (C) 2008 Eric Evans
 
-Option Explicit
+    Option Explicit On
 
 Public Enum enuPriority
     SPECIAL_MESSAGE = 0

@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Class clsFriendlistHandler
-Option Explicit
+    Option Explicit On
 
 Public Event FriendsListReply(ByVal Friends As Collection)
 Public Event FriendsUpdate(ByVal EntryNumber As Byte, ByVal FriendObj As clsFriendObj)

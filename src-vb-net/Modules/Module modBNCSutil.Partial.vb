@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modBNCSutil
-Option Explicit
+    Option Explicit On
 
 '------------------------------------------------------------------------------
 '  BNCSutil

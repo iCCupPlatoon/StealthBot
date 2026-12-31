@@ -7,7 +7,7 @@ Namespace StealthBot
 
 Partial Class clsCTooltip
 ' This is not my code
-Option Explicit
+    Option Explicit On
 
 Private Declare Sub InitCommonControls()  '\ VB6: Declare Sub "InitCommonControls" Lib "comctl32.dll"
 
@@ -22,12 +22,12 @@ Private Const WM_USER = &H400
 Private Const CW_USEDEFAULT = &H80000000
 
 ''Windows API Types
-Private Type RECT
+Private Structure RECT
         Left As Integer
         Top As Integer
         Right As Integer
         Bottom As Integer
-End Type
+End Structure
 
 ''Tooltip Window Constants
 Private Const TTS_NOPREFIX = &H2
@@ -51,7 +51,7 @@ Private Const TTDT_INITIAL = 3
 Private Const TOOLTIPS_CLASSA = "tooltips_class32"
 
 ''Tooltip Window Types
-Private Type TOOLINFO
+Private Structure TOOLINFO
     lSize As Integer
     lFlags As Integer
     hWnd As Integer
@@ -60,7 +60,7 @@ Private Type TOOLINFO
     hInstance As Integer
     lpStr As String
     lParam As Integer
-End Type
+End Structure
 
 
 Public Enum ttIconType

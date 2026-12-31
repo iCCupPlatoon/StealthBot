@@ -18,7 +18,7 @@ Partial Module modMenuObj
 'Adapted to StealthBot
 ' 2007-06-10, Andy T
 
-Option Explicit
+    Option Explicit On
 
 Public Declare Function GetMenu(ByVal hWnd As Short) As Short  '\ VB6: Declare Function "GetMenu" Lib "user32"
 Public Declare Function GetSubMenu(ByVal hMenu As Short, ByVal nPos As Short) As Short  '\ VB6: Declare Function "GetSubMenu" Lib "user32"

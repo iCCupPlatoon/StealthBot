@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modWhisperWindows
-Option Explicit
+    Option Explicit On
 
 Public colWhisperWindows As Collection
 

@@ -26,7 +26,7 @@ Partial Class clsMCPHandler
 '    A2Hash = Hash
 'End Function
 
-Option Explicit
+    Option Explicit On
 Private Const OBJECT_NAME As String = "clsMCPHandler"
 
 Private Const MCP_STARTUP       As Byte = &H1

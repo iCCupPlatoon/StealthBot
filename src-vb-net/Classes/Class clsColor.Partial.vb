@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Class clsColor
-Option Explicit
+    Option Explicit On
 
 Private Const COLOR_VERSION         As Short = 3
 

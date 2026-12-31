@@ -10,7 +10,7 @@ Partial Class clsKeyDecoder
 ' Copyright (C) 2016
 ' Provides access to the BNCSutil key decoding functions
 
-Option Explicit
+    Option Explicit On
 
 
 ' BNCSutil.dll functions

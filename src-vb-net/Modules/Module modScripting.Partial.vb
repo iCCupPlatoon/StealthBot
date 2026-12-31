@@ -14,20 +14,20 @@ Partial Module modScripting
 ' * ~~~~~~~~~~~~~~~~
 ' * Update Ribose/2009-08-15
 ' */
-Option Explicit
+    Option Explicit On
 
-Public Type scObj
+Public Structure scObj
     SCModule As Module
     ObjName  As String
     ObjType  As String
     obj      As Object
-End Type
+End Structure
 
-Public Type scInc
+Public Structure scInc
     SCModule  As Module
     IncName   As String
     lineCount As Short
-End Type
+End Structure
 
 Private m_arrObjs()         As scObj
 Private m_objCount          As Short

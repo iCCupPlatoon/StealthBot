@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Class clsDatabase
-Option Explicit
+    Option Explicit On
 
 Const ENTRY_ELEMENT_SPLIT As String = " "
 Const ENTRY_GROUP_SPLIT As String = ","

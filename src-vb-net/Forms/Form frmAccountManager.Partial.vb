@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Public Class frmAccountManager
     Inherits Form
     '\ TODO: дизайн VB6-формы и OCX-контролы не перенесены; создайте их в InitializeComponent
-Option Explicit
+    Option Explicit On
 
 Private Const M_LOGON As Byte = 0
 Private Const M_CREAT As Byte = 1

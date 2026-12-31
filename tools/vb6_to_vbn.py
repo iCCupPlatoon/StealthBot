@@ -118,8 +118,20 @@ TYPE_PAT = [
     (re.compile(r'\bAs\s+Currency\b', re.I), 'As Decimal'),
 ]
 
+def convert_types(code):
+    """VB6 Type ... End Type -> Structure ... End Structure (только вне комментариев)."""
+    lines = code.split('\n')
+    out = []
+    for ln in lines:
+        if not ln.lstrip().startswith("'"):
+            ln = re.sub(r'^(\s*(?:Public|Private|Friend)\s+)Type\s+', r'\1Structure ', ln, flags=re.I)
+            ln = re.sub(r'^(\s*)End\s+Type\b', r'\1End Structure', ln, flags=re.I)
+        out.append(ln)
+    return '\n'.join(out)
+
 SIMPLE = [
     (re.compile(r'\bOption Base 0\b', re.I), ''),
+    (re.compile(r'^\s*Option Explicit\s*$', re.I), '    Option Explicit On'),
     (re.compile(r'(?<![\w.])MsgBox\s*\(', re.I), 'MessageBox.Show('),
     (re.compile(r'\bvbCrLf\b'), 'Global.VbCrLf'),
     (re.compile(r'\bvbNewLine\b'), 'Global.VbNewLine'),
@@ -176,7 +188,7 @@ def convert_code(code):
             parts[idx] = seg
         new = ''.join(parts)
         out.append(new)
-    return '\n'.join(out)
+    return convert_types('\n'.join(out))
 
 HEADER_IMPORTS = '''Imports System
 Imports System.Runtime.InteropServices
@@ -234,6 +246,33 @@ def convert_frm(path):
     write_out(dest, header, code, 'End Class')
     return dest
 
+VBXPROJ = '''<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>StealthBot</RootNamespace>
+    <AssemblyName>StealthBot</AssemblyName>
+    <UseWindowsForms>true</UseWindowsForms>
+    <StartupObject>StealthBot.frmChat</StartupObject>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <RemoveIntegerChecks>true</RemoveIntegerChecks>
+    <EnableComHosting>false</EnableComHosting>
+    <NoWarn>$(NoWarn);CA1416;CS8981</NoWarn>
+    <!-- VB6-наследие: Winsock/MSComm/Timers — требуют замены на .NET-аналоги -->
+  </PropertyGroup>
+
+</Project>
+'''
+
+def write_vbproj():
+    dest = os.path.join(DST, 'StealthBot.vbproj')
+    with open(dest, 'w', encoding='utf-8') as f:
+        f.write(VBXPROJ)
+    return dest
+
 def main():
     counts = {'bas': 0, 'cls': 0, 'frm': 0}
     for path in sorted(glob.glob(os.path.join(SRC, '*.bas'))):
@@ -242,7 +281,8 @@ def main():
         convert_cls(path); counts['cls'] += 1
     for path in sorted(glob.glob(os.path.join(SRC, '*.frm'))):
         convert_frm(path); counts['frm'] += 1
-    print(f"Converted: {counts}")
+    write_vbproj()
+    print(f"Converted: {counts}, vbproj written")
 
 if __name__ == '__main__':
     main()

@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Class clsMenuObj
-Option Explicit
+    Option Explicit On
 
 Private m_hWnd        As Integer
 Private m_CommandID   As Integer

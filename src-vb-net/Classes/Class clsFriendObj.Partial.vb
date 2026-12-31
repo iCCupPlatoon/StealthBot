@@ -13,7 +13,7 @@ Partial Class clsFriendObj
 ' Purpose   : stores friendlist data
 '---------------------------------------------------------------------------------------
 
-Option Explicit
+    Option Explicit On
 
 Private m_Username    As String
 Private m_DisplayName As String

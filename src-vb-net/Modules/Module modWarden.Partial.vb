@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modWarden
-Option Explicit
+    Option Explicit On
 
 Private Enum SHA1Versions
   SHA1 = 0
@@ -16,7 +16,7 @@ Private Enum SHA1Versions
   Max = &HFFFFFFFF
 End Enum
 
-Private Type SHA1Context
+Private Structure SHA1Context
   IntermediateHash(0 To 4) As Integer
   LengthLow As Integer
   LengthHigh As Integer
@@ -25,9 +25,9 @@ Private Type SHA1Context
   Computed As Byte
   Corrupted As Byte
   Version As SHA1Versions
-End Type
+End Structure
 
-Private Type MD5Context
+Private Structure MD5Context
   IntermediateHash(0 To 3) As Integer
   LengthLow As Integer
   LengthHigh As Integer
@@ -35,14 +35,14 @@ Private Type MD5Context
   MessageBlock(0 To 63) As Byte
   Computed As Byte
   Corrupted As Byte
-End Type
+End Structure
 
-Private Type MedivRandomContext
+Private Structure MedivRandomContext
   Index As Integer
   Data(0 To 19) As Byte
   Source1(0 To 19) As Byte
   Source2(0 To 19) As Byte
-End Type
+End Structure
 
 Private Declare Sub rc4_init(ByVal Key As String, ByVal Base As String, ByVal Length As Short)  '\ VB6: Declare Sub "rc4_init" Lib "Warden.dll"
 Private Declare Sub rc4_crypt(ByVal Key As String, ByVal Data As String, ByVal Length As Short)  '\ VB6: Declare Sub "rc4_crypt" Lib "Warden.dll"

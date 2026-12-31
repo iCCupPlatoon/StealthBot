@@ -9,7 +9,7 @@ Partial Module modPacketBuffer
 ' modDataBuffer.bas
 ' Copyright (C) 2008 Eric Evans
 
-Option Explicit
+    Option Explicit On
 
 Private Const MAX_PACKET_CACHE_SIZE = 100
 
@@ -33,7 +33,7 @@ Public Enum enuDirectionTypes
     StoC = 2
 End Enum
 
-Private Type PACKETCACHEITEM
+Private Structure PACKETCACHEITEM
     Data()    As Byte
     PktLen    As Integer
     HasPktID  As Boolean
@@ -41,7 +41,7 @@ Private Type PACKETCACHEITEM
     PktType   As enuServerTypes
     Direction As enuDirectionTypes
     TimeDate  As Date
-End Type
+End Structure
 
 Public Enum STRINGENCODING
     ANSI = 1

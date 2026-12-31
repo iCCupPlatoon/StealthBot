@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modCommandsInfo
-Option Explicit
+    Option Explicit On
 'This module will hold all of the 'Info' Commands
 'Commands that return information, but have really no functionality
 

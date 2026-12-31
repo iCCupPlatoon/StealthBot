@@ -11,7 +11,7 @@ Partial Class clsOSVersion
 ' October 2006 from code at:
 '  http://vbnet.mvps.org/index.html?code/helpers/iswinversion.htm
 
-Option Explicit
+    Option Explicit On
 
 Private Declare Function GetVersionExA(lpVersionInformation As Object) As Short  '\ VB6: Declare Function "GetVersionEx" Lib "Kernel32.dll"
   
@@ -20,7 +20,7 @@ Private Const VER_NT_WORKSTATION       As Integer = 1
 Private Const VER_NT_DOMAIN_CONTROLLER As Integer = 2
 Private Const VER_NT_SERVER            As Integer = 3
 
-Private Type OSVERSIONINFO
+Private Structure OSVERSIONINFO
   OSVSize           As Integer         'size, in bytes, of this data structure
   dwVerMajor        As Integer         'ie NT 3.51, dwVerMajor = 3; NT 4.0, dwVerMajor = 4.
   dwVerMinor        As Integer         'ie NT 3.51, dwVerMinor = 51; NT 4.0, dwVerMinor= 0.
@@ -30,9 +30,9 @@ Private Type OSVERSIONINFO
   PlatformID        As Integer         'Identifies the operating system platform.
   szCSDVersion      As String * 128 'NT: string, such as "Service Pack 3"
                                     'Win9x: string providing arbitrary additional information
-End Type
+End Structure
 
-Private Type OSVERSIONINFOEX
+Private Structure OSVERSIONINFOEX
   OSVSize           As Integer
   dwVerMajor        As Integer
   dwVerMinor        As Integer
@@ -44,7 +44,7 @@ Private Type OSVERSIONINFOEX
   wSuiteMask        As Short
   wProductType      As Byte
   wReserved         As Byte
-End Type
+End Structure
 
 Private m_IsCached As Boolean
 Private m_OSVer    As OSVERSIONINFO

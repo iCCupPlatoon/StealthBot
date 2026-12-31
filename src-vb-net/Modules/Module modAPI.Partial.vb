@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modAPI
-Option Explicit
+    Option Explicit On
 
 'modAPI - project StealthBot
 'February 2004 - Stealth [stealth at stealthbot dot net]
@@ -25,13 +25,13 @@ Public Declare Function setsockopt(ByVal lSocketHandle As Short, ByVal lSocketLe
 Public Declare Function WSAGetLastError() As Short  '\ VB6: Declare Function "WSAGetLastError" Lib "wsock32.dll"
 Public Declare Function WSACleanup() As Short  '\ VB6: Declare Function "WSACleanup" Lib "wsock32.dll"
 
-Public Type HOSTENT
+Public Structure HOSTENT
     h_name As Integer
     h_aliases As Integer
     h_addrtype As Short
     h_length As Short
     h_addr_list As Integer
-End Type
+End Structure
 
 Public Declare Sub ExitProcess(ByVal uExitCode As Short)  '\ VB6: Declare Sub "ExitProcess" Lib "kernel32"
 

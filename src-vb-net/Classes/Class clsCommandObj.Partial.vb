@@ -9,7 +9,7 @@ Partial Class clsCommandObj
 ' clsCommandObj.cls
 ' Copyright (C) 2008 Eric Evans
 
-Option Explicit
+    Option Explicit On
 
 '// This object is a representation of a command instance. A reference to this object
 '// is returned to a script module by using the abstract IsCommand() method.

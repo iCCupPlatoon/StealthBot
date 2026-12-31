@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modOtherCode
-Option Explicit
+    Option Explicit On
 Private Const OBJECT_NAME As String = "modOtherCode"
 
 Public Const AZ As String = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"

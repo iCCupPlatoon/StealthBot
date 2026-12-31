@@ -9,7 +9,7 @@ Partial Class clsChannelObj
 ' clsUserObj.cls
 ' Copyright (C) 2008 Eric Evans
 
-Option Explicit
+    Option Explicit On
 
 Private Const CHAN_PUBLIC     As Integer = &H1
 Private Const CHAN_MODERATED  As Integer = &H2

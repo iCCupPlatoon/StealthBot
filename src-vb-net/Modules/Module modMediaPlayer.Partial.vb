@@ -9,7 +9,7 @@ Partial Module modMediaPlayer
 ' modMediaPlayer.bas
 ' Copyright (C) 2008 Eric Evans
 
-Option Explicit
+    Option Explicit On
 
 ' fake polymorphism by returning dynamic object to client
 Public Function MediaPlayer() As Object

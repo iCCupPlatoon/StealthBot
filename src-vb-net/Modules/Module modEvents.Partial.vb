@@ -9,18 +9,18 @@ Partial Module modEvents
 'StealthBot Project - modEvents.bas
 ' Andy T (andy@stealthbot.net) March 2005
 
-Option Explicit
+    Option Explicit On
 Private Const OBJECT_NAME As String = "modEvents"
 
 Private Const MSG_FILTER_MAX_EVENTS As Integer = 100 ' maximum number of storable events
 Private Const MSG_FILTER_DELAY_INT  As Integer = 500 ' interval for event count measuring
 Private Const MSG_FILTER_MSG_COUNT  As Integer = 3   ' message count maximums
 
-Private Type MSGFILTER
+Private Structure MSGFILTER
     UserObj   As Object
     EventObj  As Object
     EventTime As Date
-End Type
+End Structure
 
 Private m_arrMsgEvents()  As MSGFILTER
 Private m_eventCount      As Short

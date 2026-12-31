@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modBNCS
-Option Explicit
+    Option Explicit On
 Private Const OBJECT_NAME As String = "modBNCS"
 
 Private Declare Sub GetSystemTime(lpSystemTime As SYSTEMTIME)  '\ VB6: Declare Sub "GetSystemTime" Lib "kernel32"

@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Class clsSLongTimer
-Option Explicit
+    Option Explicit On
 
 Private m_TmrObj   As Object
 Private m_Interval As Short

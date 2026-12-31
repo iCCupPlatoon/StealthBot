@@ -13,7 +13,7 @@ Partial Class clsBotVars
 ' Purpose   : stores bot variables at runtime and is exposed to the scripting subsystem
 '  - Added Realm string in response to topic 29227 -andy
 '---------------------------------------------------------------------------------------
-Option Explicit
+    Option Explicit On
 
 Private m_sUsername                     As String
 Private m_sPassword                     As String

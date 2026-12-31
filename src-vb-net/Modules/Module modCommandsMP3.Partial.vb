@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modCommandsMP3
-Option Explicit
+    Option Explicit On
 'This module will house all commands related to manipluating the computer's Media player
 
 Public Sub OnAllowMp3(Command As clsCommandObj)

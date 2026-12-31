@@ -18,7 +18,7 @@ Partial Module modCommandCode
 ' that function, or any of the functions that it calls, in case of an unhandled
 ' exception.
 
-Option Explicit
+    Option Explicit On
 
 Public flood    As String
 Public floodCap As Byte

@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Class clsCRC32
-Option Explicit
+    Option Explicit On
 
 Private Const CRC32_POLYNOMIAL As Integer = &HEDB88320
 

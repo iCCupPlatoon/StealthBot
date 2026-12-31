@@ -10,7 +10,7 @@ Partial Class clsQuotesObj
 ' Copyright (C) 2009 Nate Book
 ' This object mirrors a collection with the added ability to save quotes as well.
 ' -Ribose/2009-08-10
-Option Explicit
+    Option Explicit On
 
 Private Const OBJECT_NAME As String = "clsQuotesObj"
 

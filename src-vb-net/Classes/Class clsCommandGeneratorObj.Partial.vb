@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Class clsCommandGeneratorObj
-Option Explicit
+    Option Explicit On
 
 
 Public Sub GenerateCommands()

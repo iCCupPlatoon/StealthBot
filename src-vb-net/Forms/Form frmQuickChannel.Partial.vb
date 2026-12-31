@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Public Class frmQuickChannel
     Inherits Form
     '\ TODO: дизайн VB6-формы и OCX-контролы не перенесены; создайте их в InitializeComponent
-Option Explicit
+    Option Explicit On
 
 Private Sub Form_Load()
     Me.Icon = frmChat.Icon

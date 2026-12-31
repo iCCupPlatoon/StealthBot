@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modBNLS
-Option Explicit
+    Option Explicit On
 Private Const OBJECT_NAME As String = "modBNLS"
 
 Private Const BNLS_CHOOSENLSREVISION  As Byte = &HD

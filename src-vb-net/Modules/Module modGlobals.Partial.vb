@@ -7,7 +7,7 @@ Namespace StealthBot
 
 Partial Module modGlobals
 'modGlobals - global variables
-Option Explicit
+    Option Explicit On
 
 Public CVERSION As String
 

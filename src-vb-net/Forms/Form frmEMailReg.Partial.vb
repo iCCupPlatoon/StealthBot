@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Public Class frmEMailReg
     Inherits Form
     '\ TODO: дизайн VB6-формы и OCX-контролы не перенесены; создайте их в InitializeComponent
-Option Explicit
+    Option Explicit On
 Private ClosedProperly As Boolean
 
 ' this is the main functionality of email registration

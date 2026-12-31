@@ -9,7 +9,7 @@ Partial Module modQuickChannels
 'modQuickChannels - Project StealthBot
 '   by Andy
 '   June 2006
-Option Explicit
+    Option Explicit On
 
 Public Sub LoadQuickChannels()
     Dim UseDefaultQC As Boolean

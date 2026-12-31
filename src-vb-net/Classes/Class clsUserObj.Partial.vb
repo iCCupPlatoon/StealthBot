@@ -9,7 +9,7 @@ Partial Class clsUserObj
 ' clsUserObj.cls
 ' Copyright (C) 2008 Eric Evans
 
-Option Explicit
+    Option Explicit On
 
 
 Private m_Flags             As Integer             ' users BNET flags

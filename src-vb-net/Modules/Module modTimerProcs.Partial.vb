@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modTimerProcs
-Option Explicit
+    Option Explicit On
 
 Public Sub Reconnect_TimerProc(ByVal hWnd As Integer, ByVal uMsg As Integer, ByVal idEvent As Integer, ByVal dwTimer As Integer)
     If (AutoReconnectActive) Then

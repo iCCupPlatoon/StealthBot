@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Class clsConfig
-Option Explicit
+    Option Explicit On
 
 ' Written by Pyro
 '  2016-3-25

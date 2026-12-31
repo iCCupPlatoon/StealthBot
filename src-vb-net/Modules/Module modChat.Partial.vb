@@ -10,7 +10,7 @@ Partial Module modChat
 '   Thanks to Skywing and Camel for much of the UTF-8 conversion code.
 
 'http://forum.valhallalegends.com/phpbbs/index.php?board=18;action=display;threadid=1027&start=0
-Option Explicit
+    Option Explicit On
 
 Private Declare Function MultiByteToWideChar(ByVal Codepage As Short, ByVal dwFlags As Short, ByVal lpMultiByteStr As Short, ByVal cchMultiByte As Short, ByVal lpWideCharStr As Short, ByVal cchWideChar As Short) As Short  '\ VB6: Declare Function "MultiByteToWideChar" Lib "Kernel32.dll"
 Private Declare Function WideCharToMultiByte(ByVal Codepage As Short, ByVal dwFlags As Short, ByVal lpWideCharStr As Short, ByVal cchWideChar As Short, ByVal lpMultiByteStr As Short, ByVal cchMultiByte As Short, ByVal lpDefaultChar As Short, ByVal lpUsedDefaultChar As Short) As Short  '\ VB6: Declare Function "WideCharToMultiByte" Lib "Kernel32.dll"
@@ -43,28 +43,28 @@ Public Enum RTBW_FLAGS ' Flags for the SETEXTEX data structure.
     RTBW_SELECTION = 2 ' Replaces selection and keeps RTF formatting.
 End Enum
 
-Private Type SETTEXTEX
+Private Structure SETTEXTEX
     Flags As RTBW_FLAGS
     Codepage As Integer
-End Type
+End Structure
 
-Private Type GETTEXTLENGTHEX
+Private Structure GETTEXTLENGTHEX
     Flags As Integer
     Codepage As Integer
-End Type
+End Structure
 
-Private Type GETTEXTEX
+Private Structure GETTEXTEX
     cb As Integer
     Flags As Integer
     Codepage As Integer
     lpDefaultChar As Integer
     lpUsedDefChar As Integer
-End Type
+End Structure
 
-Private Type CHARRANGE
+Private Structure CHARRANGE
     cpMin As Integer
     cpMax As Integer
-End Type
+End Structure
 
 Private Const WM_SETTEXT         As Integer = &HC
 Private Const WM_GETTEXT         As Integer = &HD

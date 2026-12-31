@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modCommandsAdmin
-Option Explicit
+    Option Explicit On
 'This module will hold all the commands that relate to Andmistering the bot, Changing settings
 'Editing the database, etc..
 

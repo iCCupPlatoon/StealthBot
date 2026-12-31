@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Public Class frmProfile
     Inherits Form
     '\ TODO: дизайн VB6-формы и OCX-контролы не перенесены; создайте их в InitializeComponent
-Option Explicit
+    Option Explicit On
 
 Private Const FIELD_AGE As Short = 1
 Private Const FIELD_SEX As Short = 2

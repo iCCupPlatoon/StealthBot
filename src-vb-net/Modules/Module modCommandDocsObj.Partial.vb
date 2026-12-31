@@ -27,7 +27,7 @@ Partial Module modCommandDocsObj
 '// in frmCommandManager.
 
 
-Option Explicit
+    Option Explicit On
 
 Public Function OpenCommand(ByVal strCommand As String, Optional strScriptOwner As String = Global.VbNullString, Optional ByVal EnabledOnly As Boolean = True) As clsCommandDocObj
     Set OpenCommand = New clsCommandDocObj

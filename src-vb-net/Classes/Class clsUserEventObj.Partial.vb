@@ -9,7 +9,7 @@ Partial Class clsUserEventObj
 ' clsUserEventObj.cls
 ' Copyright (C) 2008 Eric Evans
 
-Option Explicit
+    Option Explicit On
 
 Private m_EventID     As Integer
 Private m_GTC         As Decimal

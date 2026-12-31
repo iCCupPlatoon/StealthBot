@@ -6,7 +6,7 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Class clsCommandDocObjStatic
-Option Explicit
+    Option Explicit On
 
 
 

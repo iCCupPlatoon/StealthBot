@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Class clsiTunes
 ' clsiTunes.cls
 
-Option Explicit
+    Option Explicit On
 
 Private m_iTunesObj As Object
 

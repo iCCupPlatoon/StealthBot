@@ -6,41 +6,41 @@ Imports System.Windows.Forms
 Namespace StealthBot
 
 Partial Module modWindow
-Option Explicit
+    Option Explicit On
 'modSubclassing - project StealthBot
 ' authored 7/28/04 andy@stealthbot.net
 ' updated 4/12/06 to add transparency
 ' updated 12/24/06 to add hooking for the main send box on frmMain (merry Christmas!)
 
-Private Type NMHDR
+Private Structure NMHDR
     hWndFrom As Integer
     idFrom   As Integer
     Code     As Integer
-End Type
+End Structure
 
-Private Type CHARRANGE
+Private Structure CHARRANGE
     cpMin As Integer
     cpMax As Integer
-End Type
+End Structure
 
-Private Type ENLINK
+Private Structure ENLINK
     hdr    As NMHDR
     Msg    As Integer
     wParam As Integer
     lParam As Integer
     chrg   As CHARRANGE
-End Type
+End Structure
 
-Private Type TEXTRANGE
+Private Structure TEXTRANGE
     chrg      As CHARRANGE
     lpstrText As String
-End Type
+End Structure
 
-Private Type COPYDATASTRUCT
+Private Structure COPYDATASTRUCT
     dwData As Integer
     cbData As Integer
     lpData As Integer
-End Type
+End Structure
 
 Public ID_TASKBARICON       As Short
 Public TASKBARCREATED_MSGID As Integer

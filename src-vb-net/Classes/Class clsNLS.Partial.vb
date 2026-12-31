@@ -11,7 +11,7 @@ Partial Class clsNLS
 ' this class provides scripters the ability to use the features of nls.c/h in BNCSutil:
 ' NLS/SRP handling functions
 
-Option Explicit
+    Option Explicit On
 
 
 ' BNCSutil.dll functions

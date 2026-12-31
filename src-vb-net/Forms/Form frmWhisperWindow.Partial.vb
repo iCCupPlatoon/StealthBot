@@ -8,7 +8,7 @@ Namespace StealthBot
 Partial Public Class frmWhisperWindow
     Inherits Form
     '\ TODO: дизайн VB6-формы и OCX-контролы не перенесены; создайте их в InitializeComponent
-Option Explicit
+    Option Explicit On
 
 Private m_sWhisperTo As String
 Private m_imyIndex As Short
