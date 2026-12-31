@@ -14,10 +14,7 @@ Partial Public Class frmChat
 
 'Classes
 Public WithEvents ClanHandler As clsClanPacketHandler
-Attribute ClanHandler.VB_VarHelpID = -1
 Public WithEvents FriendListHandler As clsFriendlistHandler
-Attribute FriendListHandler.VB_VarHelpID = -1
-
 'Variables
 Private m_lCurItemIndex As Integer
 Private m_HandlingPaste As Boolean
